@@ -1,4 +1,4 @@
-#Чсло задам наперёд
+#Чсло задам наперёда
 def InvertDigits(K):
     result = 0
     while K > 0:
